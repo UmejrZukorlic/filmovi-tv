@@ -3,21 +3,27 @@
 <style>
 html,body{margin:0;width:1920px;height:1080px;background:#111;color:#eee;font-family:sans-serif;overflow:hidden}
 #groups,#chans{position:absolute;top:110px;bottom:0;overflow:hidden}
-#groups{left:0;width:560px;border-right:2px solid #333}
-#chans{left:580px;right:0}
+#groups{left:0;width:420px;border-right:2px solid #333}
+#chans{left:440px;right:0}
 h1{margin:0;padding:30px 40px;font-size:44px}
 #status{position:absolute;top:40px;right:40px;font-size:28px;color:#aaa}
-.it{height:84px;line-height:84px;padding:0 30px;font-size:32px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center}
-.it img{width:110px;height:62px;object-fit:contain;margin-right:24px;background:#222}
+#q{position:absolute;top:30px;left:400px;width:900px;font-size:34px;padding:10px 20px;background:#222;color:#fff;border:2px solid #555;border-radius:8px}
+#q:focus{border-color:#e50914}
+.it{height:96px;padding:0 30px;font-size:32px;white-space:nowrap;overflow:hidden;display:flex;align-items:center}
+#chans .it{height:118px}
+.it img{width:180px;height:104px;object-fit:cover;margin-right:28px;background:#222;flex:none}
+.it span{overflow:hidden;text-overflow:ellipsis}
+.it small{color:#999;margin-left:16px;flex:none}
 .sel{background:#333}
 .focus .sel{background:#e50914;color:#fff}
+.focus .sel small{color:#fff}
 #player{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#000;display:none}
 #player video{width:100%;height:100%}
-#osd{position:absolute;left:60px;bottom:60px;font-size:40px;background:rgba(0,0,0,.6);padding:16px 30px;border-radius:8px}
+#osd{position:absolute;left:60px;bottom:60px;font-size:40px;background:rgba(0,0,0,.7);padding:16px 30px;border-radius:8px}
 </style></head>
 <body>
-<h1>Filmovi TV</h1><div id="status">Učitavam…</div>
+<h1>Filmovi TV</h1><input id="q" placeholder="Pretraga – izaberi 'Pretraga' i pritisni OK"><div id="status"></div>
 <div id="groups"></div><div id="chans"></div>
 <div id="player"><video id="video" autoplay></video><div id="osd"></div></div>
-<script src="m3u.js"></script><script src="app.js"></script>
+<script src="pick.js"></script><script src="app.js"></script>
 </body></html>
