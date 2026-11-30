@@ -1,0 +1,10 @@
+{
+  "name": "filmovi-tv",
+  "version": "1.0.0",
+  "description": "Besplatni legalni filmski i TV kanali (Free-TV) za Samsung TV",
+  "packageType": "app",
+  "appName": "Filmovi TV",
+  "appPath": "index.html",
+  "keys": ["ChannelUp", "ChannelDown", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop"],
+  "license": "MIT"
+}

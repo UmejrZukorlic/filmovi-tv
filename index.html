@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Filmovi TV</title>
+<style>
+html,body{margin:0;width:1920px;height:1080px;background:#111;color:#eee;font-family:sans-serif;overflow:hidden}
+#groups,#chans{position:absolute;top:110px;bottom:0;overflow:hidden}
+#groups{left:0;width:560px;border-right:2px solid #333}
+#chans{left:580px;right:0}
+h1{margin:0;padding:30px 40px;font-size:44px}
+#status{position:absolute;top:40px;right:40px;font-size:28px;color:#aaa}
+.it{height:84px;line-height:84px;padding:0 30px;font-size:32px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center}
+.it img{width:110px;height:62px;object-fit:contain;margin-right:24px;background:#222}
+.sel{background:#333}
+.focus .sel{background:#e50914;color:#fff}
+#player{position:absolute;left:0;top:0;width:1920px;height:1080px;background:#000;display:none}
+#player video{width:100%;height:100%}
+#osd{position:absolute;left:60px;bottom:60px;font-size:40px;background:rgba(0,0,0,.6);padding:16px 30px;border-radius:8px}
+</style></head>
+<body>
+<h1>Filmovi TV</h1><div id="status">Učitavam…</div>
+<div id="groups"></div><div id="chans"></div>
+<div id="player"><video id="video" autoplay></video><div id="osd"></div></div>
+<script src="m3u.js"></script><script src="app.js"></script>
+</body></html>
